@@ -1,2 +1,4 @@
 - nginx
 - systemd
+- http://cloud.spring.io/spring-cloud-static/Brixton.SR5/#_quick_start
+- http://book.itmuch.com/2%20Spring%20Cloud/2.1.6%20Consul%E9%AB%98%E5%8F%AF%E7%94%A8.html
